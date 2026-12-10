@@ -24,7 +24,7 @@ const FareShare: React.FC<FareShareProps> = () => {
         <CardContent sx={{ maxWidth: 600 }}>
           <Typography variant="h1">Fare Share</Typography>
           <Typography pb={1}>
-            Split the bill based on how much each person bought. Those who bought less get to pay
+            Split the bill based on how much each person bought. Those who bought less pay
             (proportionally) less! (e.g. If you are responsible for 50% of the cost, then you pay
             50% of the final total)
           </Typography>
@@ -59,7 +59,7 @@ const FareShare: React.FC<FareShareProps> = () => {
                 textFieldProps={{
                   label: 'Total',
                   size: 'small',
-                  onFocus: (e) => e.target.setSelectionRange(0, e.target.value.length)
+                  onFocus: (e) => e.target.setSelectionRange(0, e.target.value.length),
                 }}
               />
             </Grid2>
