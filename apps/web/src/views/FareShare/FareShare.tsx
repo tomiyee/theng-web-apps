@@ -1,12 +1,11 @@
 import { Box, Button, Card, CardContent, Divider, Grid2, Typography } from '@mui/material';
 import React, { useState } from 'react';
-import _ from 'lodash';
 import FloatField from '../../components/FloatField';
 import PersonSection from './PersonSection';
 import FareShareTable from './FareShareTable';
 import { IndividualContribution, INITIAL_BILL, newIndividualContributor } from './fareShareUtils';
 
-type FareShareProps = {};
+type FareShareProps = Record<string, never>;
 
 const FareShare: React.FC<FareShareProps> = () => {
   const [itemizedBill, setItemizedBill] = useState<IndividualContribution[]>(INITIAL_BILL);
