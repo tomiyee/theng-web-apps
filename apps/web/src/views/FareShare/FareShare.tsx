@@ -1,12 +1,11 @@
 import { Box, Button, Card, CardContent, Divider, Grid2, Typography } from '@mui/material';
 import React, { useState } from 'react';
-import _ from 'lodash';
 import FloatField from '../../components/FloatField';
 import PersonSection from './PersonSection';
 import FareShareTable from './FareShareTable';
 import { IndividualContribution, INITIAL_BILL, newIndividualContributor } from './fareShareUtils';
 
-type FareShareProps = {};
+type FareShareProps = Record<string, never>;
 
 const FareShare: React.FC<FareShareProps> = () => {
   const [itemizedBill, setItemizedBill] = useState<IndividualContribution[]>(INITIAL_BILL);
@@ -24,7 +23,7 @@ const FareShare: React.FC<FareShareProps> = () => {
         <CardContent sx={{ maxWidth: 600 }}>
           <Typography variant="h1">Fare Share</Typography>
           <Typography pb={1}>
-            Split the bill based on how much each person bought. Those who bought less get to pay
+            Split the bill based on how much each person bought. Those who bought less pay
             (proportionally) less! (e.g. If you are responsible for 50% of the cost, then you pay
             50% of the final total)
           </Typography>
@@ -59,7 +58,7 @@ const FareShare: React.FC<FareShareProps> = () => {
                 textFieldProps={{
                   label: 'Total',
                   size: 'small',
-                  onFocus: (e) => e.target.setSelectionRange(0, e.target.value.length)
+                  onFocus: (e) => e.target.setSelectionRange(0, e.target.value.length),
                 }}
               />
             </Grid2>

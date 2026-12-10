@@ -3,7 +3,7 @@ import React from 'react';
 import HomeIcon from '@mui/icons-material/Home';
 import { useNavigate } from 'react-router-dom';
 
-type NavBarProps = {};
+type NavBarProps = Record<string, never>;
 
 export const NavBar: React.FC<NavBarProps> = () => {
   const navigate = useNavigate();

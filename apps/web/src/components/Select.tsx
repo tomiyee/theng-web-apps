@@ -33,7 +33,7 @@ const Select = <T extends MenuItemProps['value']>(props: DropdownSelectProps<T>)
 
   const changeHandler = useCallback((e: SelectChangeEvent<T>) => {
     onChange(e.target.value as T);
-  }, []);
+  }, [onChange]);
 
   return (
     <FormControl fullWidth>

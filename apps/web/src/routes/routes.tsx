@@ -1,14 +1,14 @@
 import { createBrowserRouter } from 'react-router-dom';
 import ErrorPage from '../views/ErrorPage/ErrorPage';
 import { MainLayout } from './MainLayout';
-import { lazy } from 'react';
 import { BASE_URL } from '../constants';
-
-const LandingPage = lazy(() => import('../views/Landing/Landing'));
-const FareSharePage = lazy(() => import('../views/FareShare/FareShare'));
-const NumPadTrainerPage = lazy(() => import('../views/NumPadTrainer/NumPadTrainer'));
-const RicePurityPage = lazy(() => import('../views/RicePurity/RicePurity'));
-const FoxGamePage = lazy(() => import('../views/FoxGame/FoxGame'));
+import {
+  FareSharePage,
+  FoxGamePage,
+  LandingPage,
+  NumPadTrainerPage,
+  RicePurityPage,
+} from './pages';
 
 export const router = createBrowserRouter([
   {
